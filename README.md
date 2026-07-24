@@ -58,3 +58,4 @@ Open `http://localhost:8501` and enter comma-separated feature values to get a p
 ├── mainapp.py                          # Streamlit app
 └── README.md
 ```
+now a days credit card fruads are increasing more in number in order to reduce the fraud cases we are noe building a machine learning model
